@@ -1,20 +1,20 @@
 {
-  "name": "pyteomics",
-  "package": "pyteomics",
-  "version": "1.0.0",
-  "title": "مكتبة pyteomics — مكتبة pyteomics للغة APL للغة APL",
-  "description": "مكتبة pyteomics للغة APL. كلمات عربية للغة APL تلف حزمة pyteomics.",
-  "entry": "pyteomics_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyteomics"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyteomics"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyteomics"
+ "name": "pyteomics",
+ "package": "pyteomics",
+ "version": "1.0.0",
+ "title": "مكتبة pyteomics للغة APL",
+ "description": "مكتبة pyteomics للغة APL. كلمات عربية للغة APL تلف حزمة pyteomics.",
+ "entry": "pyteomics_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyteomics"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyteomics"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyteomics"
 }
