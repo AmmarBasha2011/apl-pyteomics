@@ -3,7 +3,7 @@
  "package": "pyteomics",
  "version": "1.0.0",
  "title": "مكتبة pyteomics للغة APL",
- "description": "مكتبة pyteomics للغة APL. كلمات عربية للغة APL تلف حزمة pyteomics.",
+ "description": "تحليل بيانات البروتينات بأسماء عربية: الطيف والزمن والملفات.",
  "entry": "pyteomics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
